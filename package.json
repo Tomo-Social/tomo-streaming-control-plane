@@ -4,13 +4,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "dev": "tsx watch src/main.ts",
-    "start": "node dist/main.js",
+    "build": "node init && tsc -p tsconfig.json",
+    "dev": "node init && tsx watch src/main.ts",
+    "start": "node init && node dist/main.js",
     "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {
     "dockerode": "^5.0.1",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "ws": "^8.18.3"
   },
   "devDependencies": {
